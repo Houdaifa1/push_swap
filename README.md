@@ -8,7 +8,7 @@
 ![42](https://img.shields.io/badge/school-42-black?style=for-the-badge)
 ![Score](https://img.shields.io/badge/score-100%2F100-brightgreen?style=for-the-badge)
 
-**[Open the visualizer](https://houdaifa.dev/work/push-swap/)**, made by [Houdaifa Drahm](https://houdaifa.dev/)
+**[Open the visualizer](https://houdaifa.dev/work/push-swap/)**, demo by [Houdaifa Drahm](https://houdaifa.dev/)
 
 </div>
 
